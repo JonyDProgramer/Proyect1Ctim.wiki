@@ -24,7 +24,12 @@ Galaga 88 is an arcade videogame developed and published in 1987 by Namco. The g
 
 ***
 ## Index
-* as * as
+* Home
+* General Analysis
+* Design
+* UI
+* Audio
+* Art
 
 ***
 
