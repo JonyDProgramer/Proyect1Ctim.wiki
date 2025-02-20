@@ -15,3 +15,9 @@ RepeatersStudio logo
 
 ## Game description
 
+
+***
+
+
+## References
+https://www.top80sgames.com/site/content/galaga-88
