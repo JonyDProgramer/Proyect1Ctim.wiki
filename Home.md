@@ -17,7 +17,16 @@ RepeatersStudio logo
 Galaga 88 is an arcade videogame developed and published in 1987 by Namco. The game consist of a shoot em up where there launch of a starship named the Blast Fighter with the objective of destroy the Galaga forces amd their home planet.
 
 ***
+## Members
+* Jonathan Rodríguez
+* Xavier Macias
+* Tomas Heurtley
 
+***
+## Index
+* as*as
+
+***
 
 ## References
 https://en.wikipedia.org/wiki/Galaga_%2788
